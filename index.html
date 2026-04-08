@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amasijos del Campo</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f5f7fa;
+    color: #333;
+}
+
+/* HEADER MÁS PROFESIONAL */
+header {
+    background: linear-gradient(135deg, #c0392b, #e74c3c);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header h1 {
+    font-size: 2.8em;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2em;
+    opacity: 0.9;
+}
+
+/* BOTONES MÁS BONITOS */
+.btn {
+    display: inline-block;
+    margin: 10px 5px;
+    padding: 12px 22px;
+    background: #25D366;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #1ebe5d;
+    transform: scale(1.05);
+}
+
+/* SECCIONES */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-size: 2em;
+}
+
+/* GRID PROFESIONAL */
+.productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* TARJETAS MÁS ELEGANTES */
+.producto {
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.producto:hover {
+    transform: translateY(-8px);
+}
+
+/* IMÁGENES */
+.producto img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+/* SLIDER */
+.slider {
+    width: 100%;
+    height: 180px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.slides img {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 0.8s ease;
+}
+
+.slides img.active {
+    opacity: 1;
+}
+
+/* BOTONES SLIDER */
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.4);
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+/* DOTS */
+.dots {
+    position: absolute;
+    bottom: 10px;
+    width: 100%;
+    text-align: center;
+}
+
+.dots span {
+    width: 8px;
+    height: 8px;
+    margin: 3px;
+    background: white;
+    border-radius: 50%;
+    opacity: 0.5;
+    display: inline-block;
+}
+
+.dots .active {
+    opacity: 1;
+}
+
+/* PROMO MÁS LLAMATIVA */
+.promo {
+    background: linear-gradient(135deg, #ffe5d0, #ffd2b3);
+    padding: 40px;
+    border-radius: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* FOOTER */
+footer {
+    background: #222;
+    color: #aaa;
+    padding: 30px;
+}
+
+/* WHATSAPP */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    padding: 16px;
+    border-radius: 50%;
+    font-size: 22px;
+    text-decoration: none;
+    color: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+/* ANIMACIONES SCROLL */
+.animar {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease;
+}
+
+.animar.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+.btn:active {
+    transform: scale(0.95);
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Amasijos del Campo</h1>
+    <p>Calidad, tradición y sabor en cada bocado</p>
+
+    <a class="btn" href="https://wa.me/573223608475?text=Hola,%20quiero%20hacer%20un%20pedido" target="_blank">
+        Pedir por WhatsApp
+    </a>
+
+    <a class="btn" href="https://wa.me/573223608475?text=Hola,%20quiero%20ver%20el%20catálogo%20completo" target="_blank">
+        Ver catálogo completo
+    </a>
+</header>
+
+<section class="animar">
+    <h2>¿Por qué elegirnos?</h2>
+    <p>✔ Ingredientes frescos<br>
+       ✔ Producción diaria<br>
+       ✔ Precios al por mayor y detal</p>
+</section>
+
+<section class="animar">
+    
+<h2>Nuestros Productos</h2>
+
+<div class="productos">
+
+    <!-- Arepa Blanca -->
+    <div class="producto animar">
+        <img src="https://via.placeholder.com/260">
+        <h3>Arepa Blanca</h3>
+        <p>Hecha con maíz pelado de alta calidad</p>
+
+        <a class="btn" href="https://wa.me/573223608475?text=Hola,%20quiero%20pedir%20arepas%20blancas" target="_blank">
+            Pedir
+        </a>
+    </div>
+
+    <!-- Arepa Amarilla con slider -->
+    <div class="producto animar">
+        <div class="slider">
+            <div class="slides">
+                <img src="arepasamarillas.jpg" class="active">
+                <img src="arepasgrandesamarillas.jpg">
+                <img src="mucchasarepas-amarillas.jpg">
+            </div>
+
+            <button class="prev">❮</button>
+            <button class="next">❯</button>
+            <div class="dots"></div>
+        </div>
+
+        <h3>Arepa Amarilla</h3>
+        <p>Harina de maíz amarillo de alta calidad</p>
+
+        <a class="btn" href="https://wa.me/573223608475?text=Hola,%20quiero%20pedir%20arepas%20amarillas" target="_blank">
+            Pedir
+        </a>
+    </div>
+
+    <!-- Arepa Negra -->
+    <div class="producto animar">
+        <img src="https://via.placeholder.com/260">
+        <h3>Arepa Negra</h3>
+        <p>Elaborada con maíz negro tradicional</p>
+
+        <a class="btn" href="https://wa.me/573223608475?text=Hola,%20quiero%20pedir%20arepas%20negras" target="_blank">
+            Pedir
+        </a>
+    </div>
+
+</div>
+</section>
+
+<section class="animar promo">
+    <h2>🔥 Promoción</h2>
+    <p>Compra al por mayor y recibe descuentos especiales</p>
+    <p>envios al por mayor via remesa a las diferentes terminales de transporte</p>
+   <p>Bogota, Tunja y municipios cercanos a Cienega</p>
+    <a class="btn" href="https://wa.me/573223608475?text=Hola,%20quiero%20comprar%20al%20por%20mayor" target="_blank">
+        Solicitar precio
+    </a>
+</section>
+
+<section class="animar">
+    <h2>Contáctanos</h2>
+    <p>📍 Cienega, Boyacá, Colombia</p>
+    <p>📞 3223608475</p>
+</section>
+
+<footer>
+    <p>© 2026 Amasijos del Campo</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/573223608475?text=Hola,%20quiero%20información" target="_blank">💬</a>
+
+<script>
+document.querySelectorAll(".slider").forEach(slider => {
+
+    let slides = slider.querySelectorAll("img");
+    let prev = slider.querySelector(".prev");
+    let next = slider.querySelector(".next");
+    let dotsContainer = slider.querySelector(".dots");
+
+    let index = 0;
+
+    slides.forEach((_, i) => {
+        const dot = document.createElement("span");
+        dot.addEventListener("click", () => showSlide(i));
+        dotsContainer.appendChild(dot);
+    });
+
+    const dots = dotsContainer.querySelectorAll("span");
+
+    function showSlide(i) {
+        slides[index].classList.remove("active");
+        dots[index].classList.remove("active");
+
+        index = i;
+
+        slides[index].classList.add("active");
+        dots[index].classList.add("active");
+    }
+
+    next.addEventListener("click", () => {
+        let i = (index + 1) % slides.length;
+        showSlide(i);
+    });
+
+    prev.addEventListener("click", () => {
+        let i = (index - 1 + slides.length) % slides.length;
+        showSlide(i);
+    });
+
+    setInterval(() => {
+        let i = (index + 1) % slides.length;
+        showSlide(i);
+    }, 3000);
+
+    showSlide(0);
+});
+</script>
+<script>
+const elementos = document.querySelectorAll('.animar');
+
+function mostrarElementos() {
+    const trigger = window.innerHeight * 0.85;
+
+    elementos.forEach(el => {
+        const top = el.getBoundingClientRect().top;
+
+        if (top < trigger) {
+            el.classList.add('visible');
+        }
+    });
+}
+
+window.addEventListener('scroll', mostrarElementos);
+window.addEventListener('load', mostrarElementos);
+</script>
+</body>
+</html>
